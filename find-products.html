@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find a Product — Qemtex Powder Coatings</title>
+<meta name="description" content="Browse the full Qemtex powder coating range and filter by colour, gloss level, finish, powder type, functional coating or TGIC content to find the exact product you need.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo-full-dark.png" alt="Qemtex" class="logo__img logo__img--dark">
+      <img src="assets/img/logo-full-white.png" alt="Qemtex" class="logo__img logo__img--light">
+    </a>
+
+    <nav class="nav" id="siteNav">
+      <div class="nav-item">
+        <a href="products.html">Products <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="find-products.html" class="nav-dropdown__featured" aria-current="page"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Find a Product</a>
+          <div class="nav-dropdown__divider"></div>
+          <span class="nav-dropdown__label">Explore</span>
+          <a href="chemistries.html">Chemistries</a>
+          <a href="specialty-coatings.html">Specialty Coatings</a>
+          <a href="colour-range.html">Colour Range</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="industries.html">Industries <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="industry-architecture.html">Architecture &amp; Construction</a>
+          <a href="industry-appliances.html">Appliances &amp; White Goods</a>
+          <a href="industry-furniture.html">Furniture</a>
+          <a href="industry-industrial.html">General Industrial</a>
+          <a href="industry-automotive.html">Automotive &amp; Transportation</a>
+          <a href="industry-oilgas.html">Oil &amp; Gas / Pipeline</a>
+          <a href="industry-agriculture.html">Agriculture &amp; Heavy Equipment</a>
+          <a href="industry-electrical.html">Electronics &amp; Electrical</a>
+        </div>
+      </div>
+      <a href="services.html">Services</a>
+      <a href="rd.html">R&amp;D</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html?intent=sample" class="btn btn--ghost btn--sm">Request a Sample</a>
+      <a href="contact.html?intent=quote" class="btn btn--primary btn--sm">Request a Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Hero -->
+  <section class="page-intro">
+    <div class="container">
+      <p class="eyebrow reveal">Find a product</p>
+      <h1 class="reveal">Find the exact powder coating your project needs</h1>
+      <p class="reveal">Filter the full Qemtex range by colour, gloss level, finish, powder type, functional coating or TGIC content — or browse everything at once. Every result links to full technical detail and a free sample.</p>
+
+      <div class="hero__ctas reveal" style="margin-top:2rem; padding-bottom:2.5rem;">
+        <a href="contact.html?intent=sample" class="btn btn--primary">Request a Sample</a>
+        <a href="contact.html?intent=quote" class="btn btn--ghost">Request a Custom Match</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Filter + Grid -->
+  <section class="section">
+    <div class="container">
+
+      <div class="finder-layout">
+
+        <div class="finder-scrim" id="finderScrim"></div>
+        <aside class="finder-sidebar" id="finderSidebar">
+          <div class="finder-sidebar__head">
+            <h2>Filters</h2>
+            <div style="display:flex; align-items:center; gap:1.1rem;">
+              <button type="button" class="finder-sidebar__clear" id="finderClearAll">Clear all</button>
+              <button type="button" class="finder-sidebar__close" id="finderSidebarClose" aria-label="Close filters">
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">Color <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list filter-group__list--scroll">
+              <label class="filter-check"><input type="checkbox" data-group="color" value="red" data-label="Red"><span class="filter-check__swatch" style="background:#CC0605;"></span><span class="filter-check__label">Red</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="orange" data-label="Orange"><span class="filter-check__swatch" style="background:#E75B12;"></span><span class="filter-check__label">Orange</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="yellow" data-label="Yellow"><span class="filter-check__swatch" style="background:#E5BE01;"></span><span class="filter-check__label">Yellow</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="green" data-label="Green"><span class="filter-check__swatch" style="background:#3b7a57;"></span><span class="filter-check__label">Green</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="blue" data-label="Blue"><span class="filter-check__swatch" style="background:#2271B3;"></span><span class="filter-check__label">Blue</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="purple" data-label="Purple"><span class="filter-check__swatch" style="background:#6C4675;"></span><span class="filter-check__label">Purple</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="brown" data-label="Brown"><span class="filter-check__swatch" style="background:#755C48;"></span><span class="filter-check__label">Brown</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="grey" data-label="Grey"><span class="filter-check__swatch" style="background:#8F9695;"></span><span class="filter-check__label">Grey</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="black" data-label="Black"><span class="filter-check__swatch" style="background:#0A0A0A;"></span><span class="filter-check__label">Black</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="white" data-label="White"><span class="filter-check__swatch" style="background:#F6F3EA;"></span><span class="filter-check__label">White</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="metallic" data-label="Metallic / Silver"><span class="filter-check__swatch" style="background:linear-gradient(135deg,#d8d8d8,#8a8a8a 45%,#f0f0f0 60%,#767676);"></span><span class="filter-check__label">Metallic / Silver</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="color" value="gold" data-label="Gold"><span class="filter-check__swatch" style="background:linear-gradient(135deg,#d4af37,#8a6d1d 45%,#f1d570 60%,#7a5c17);"></span><span class="filter-check__label">Gold</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">Gloss Level <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list">
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="flat" data-label="Flat"><span class="filter-check__label">Flat</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="matte" data-label="Matte"><span class="filter-check__label">Matte</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="satin" data-label="Satin"><span class="filter-check__label">Satin</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="semi-gloss" data-label="Semi-Gloss"><span class="filter-check__label">Semi-Gloss</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="gloss" data-label="Gloss"><span class="filter-check__label">Gloss</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="gloss" value="high-gloss" data-label="High Gloss"><span class="filter-check__label">High Gloss</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">Finish <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list">
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="smooth" data-label="Smooth"><span class="filter-check__label">Smooth</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="fine-texture" data-label="Fine Texture"><span class="filter-check__label">Fine Texture</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="sand-texture" data-label="Sand Texture"><span class="filter-check__label">Sand Texture</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="antique-texture" data-label="Antique Texture"><span class="filter-check__label">Antique Texture</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="wrinkle" data-label="Wrinkle"><span class="filter-check__label">Wrinkle</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="finish" value="metallic-effect" data-label="Metallic Effect"><span class="filter-check__label">Metallic Effect</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">Powder Type <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list">
+              <label class="filter-check"><input type="checkbox" data-group="type" value="polyester" data-label="Polyester"><span class="filter-check__label">Polyester</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="type" value="epoxy" data-label="Epoxy"><span class="filter-check__label">Epoxy</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="type" value="hybrid" data-label="Epoxy-Polyester Hybrid"><span class="filter-check__label">Epoxy-Polyester Hybrid</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="type" value="polyurethane" data-label="Polyurethane"><span class="filter-check__label">Polyurethane</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="type" value="acryl" data-label="Acryl"><span class="filter-check__label">Acryl</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">Functional Coatings <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list">
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="super-durable" data-label="Super Durable"><span class="filter-check__label">Super Durable</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="fbe" data-label="FBE"><span class="filter-check__label">FBE</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="esd" data-label="ESD / Anti-Static"><span class="filter-check__label">ESD / Anti-Static</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="antimicrobial" data-label="Antimicrobial"><span class="filter-check__label">Antimicrobial</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="anti-graffiti" data-label="Anti-Graffiti"><span class="filter-check__label">Anti-Graffiti</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="heat-resistant" data-label="Heat-Resistant"><span class="filter-check__label">Heat-Resistant</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="functional" value="zinc-rich" data-label="Zinc-Rich Primer"><span class="filter-check__label">Zinc-Rich Primer</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button type="button" class="filter-group__title">TGIC <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="filter-group__list">
+              <label class="filter-check"><input type="checkbox" data-group="tgic" value="tgic" data-label="TGIC"><span class="filter-check__label">TGIC</span><span class="filter-check__count"></span></label>
+              <label class="filter-check"><input type="checkbox" data-group="tgic" value="tgic-free" data-label="TGIC-Free"><span class="filter-check__label">TGIC-Free</span><span class="filter-check__count"></span></label>
+            </div>
+          </div>
+        </aside>
+
+        <div class="finder-main">
+          <div class="finder-mobile-bar">
+            <button type="button" class="finder-mobile-bar__btn" id="finderFilterToggle">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Filters
+            </button>
+          </div>
+
+          <div class="finder-toolbar">
+            <p class="finder-toolbar__count"><strong id="finderCount">32</strong> products</p>
+            <div class="finder-sort">
+              <label for="finderSort">Sort by</label>
+              <select id="finderSort">
+                <option value="featured">Featured</option>
+                <option value="name-asc">Name A&ndash;Z</option>
+                <option value="name-desc">Name Z&ndash;A</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="finder-chips" id="finderChips" hidden></div>
+
+          <div class="finder-grid" id="finderGrid"></div>
+
+          <div class="finder-empty" id="finderEmpty">
+            <h3>No products match those filters</h3>
+            <p>Try removing a filter, or ask our technical team for a recommendation.</p>
+            <a href="contact.html?intent=quote" class="btn btn--ghost" style="margin-top:1.5rem;">Ask Our Team</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Final CTA -->
+  <section class="section final-cta">
+    <div class="container final-cta__inner reveal">
+      <h2>Still not sure which product is right?</h2>
+      <p>Tell us your substrate, environment and finish, and our technical team will recommend the right coating — with a free sample to confirm before you order.</p>
+      <div class="final-cta__ctas">
+        <a href="contact.html?intent=sample" class="btn btn--primary">Request a Sample</a>
+        <a href="contact.html?intent=quote" class="btn btn--ghost-dark">Request a Quote</a>
+      </div>
+    </div>
+    <div class="final-cta__strip" id="finalStrip" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a href="index.html" class="logo"><img src="assets/img/logo-full-white.png" alt="Qemtex" class="logo__img"></a>
+      <p>Powder coatings made for life. Qemtex is a leading manufacturer of high-performance powder coatings in the UAE, delivering durability, beauty and protection for every surface.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="find-products.html">Find a Product</a></li>
+        <li><a href="chemistries.html">Chemistries</a></li>
+        <li><a href="specialty-coatings.html">Specialty Coatings</a></li>
+        <li><a href="colour-range.html">Colour Range</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Industries</h4>
+      <ul>
+        <li><a href="industry-architecture.html">Architecture &amp; Construction</a></li>
+        <li><a href="industry-appliances.html">Appliances &amp; White Goods</a></li>
+        <li><a href="industry-furniture.html">Furniture</a></li>
+        <li><a href="industry-industrial.html">General Industrial</a></li>
+        <li><a href="industry-automotive.html">Automotive &amp; Transportation</a></li>
+        <li><a href="industry-oilgas.html">Oil &amp; Gas / Pipeline</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html#manufacturing">Our Facility</a></li>
+        <li><a href="about.html#quality">Quality &amp; Certifications</a></li>
+        <li><a href="about.html#sustainability">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer__col footer__contact">
+      <h4>Get in Touch</h4>
+      <p>P.O. Box 41667<br>Sharjah, United Arab Emirates</p>
+      <p><a href="tel:+97165317777">+971 6 531 7777</a></p>
+      <p><a href="mailto:info@qemtex.com">info@qemtex.com</a></p>
+      <p><a href="https://www.qemtex.com">www.qemtex.com</a></p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>&copy; 2026 Qemtex Powder Coatings LLC. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="sitemap.html">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products-data.js?v=1"></script>
+<script src="js/main.js?v=7"></script>
+</body>
+</html>

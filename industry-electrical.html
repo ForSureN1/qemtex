@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 
@@ -26,7 +26,17 @@
     </a>
 
     <nav class="nav" id="siteNav">
-      <a href="products.html">Products</a>
+      <div class="nav-item">
+        <a href="products.html">Products <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="find-products.html" class="nav-dropdown__featured"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Find a Product</a>
+          <div class="nav-dropdown__divider"></div>
+          <span class="nav-dropdown__label">Explore</span>
+          <a href="chemistries.html">Chemistries</a>
+          <a href="specialty-coatings.html">Specialty Coatings</a>
+          <a href="colour-range.html">Colour Range</a>
+        </div>
+      </div>
       <div class="nav-item">
         <a href="industries.html" aria-current="page">Industries <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav-dropdown">
@@ -42,6 +52,7 @@
       </div>
       <a href="services.html">Services</a>
       <a href="rd.html">R&amp;D</a>
+      <a href="downloads.html">Downloads</a>
       <a href="about.html">About Us</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -126,11 +137,11 @@
         <p class="eyebrow">Recommended systems</p>
         <p style="margin-top:1.1rem;">Epoxy for insulation, busbars and interior components; Polyester / Super Durable for outdoor enclosures; ESD / Anti-Static range for EPA equipment and cleanrooms; Epoxy-Polyester Hybrid for indoor panels and racks.</p>
         <div class="tag-list tag-list--systems">
-          <a href="products.html#epoxy" class="tag-list__item">Epoxy</a>
-          <a href="products.html#polyester" class="tag-list__item">Polyester</a>
-          <a href="products.html#specialty" class="tag-list__item">Super Durable Polyester</a>
-          <a href="products.html#specialty" class="tag-list__item">ESD / Anti-Static</a>
-          <a href="products.html#hybrid" class="tag-list__item">Epoxy-Polyester Hybrid</a>
+          <a href="chemistry-epoxy.html" class="tag-list__item">Epoxy</a>
+          <a href="chemistry-polyester.html" class="tag-list__item">Polyester</a>
+          <a href="specialty-superdurable.html" class="tag-list__item">Super Durable Polyester</a>
+          <a href="specialty-esd.html" class="tag-list__item">ESD / Anti-Static</a>
+          <a href="chemistry-hybrid.html" class="tag-list__item">Epoxy-Polyester Hybrid</a>
         </div>
       </div>
     </div>
@@ -178,12 +189,11 @@
     <div class="footer__col">
       <h4>Products</h4>
       <ul>
-        <li><a href="products.html#epoxy">Epoxy</a></li>
-        <li><a href="products.html#hybrid">Epoxy-Polyester Hybrid</a></li>
-        <li><a href="products.html#polyester">Polyester</a></li>
-        <li><a href="products.html#polyurethane">Polyurethane</a></li>
-        <li><a href="products.html#acryl">Acryl</a></li>
-        <li><a href="products.html#specialty">Specialty Coatings</a></li>
+        <li><a href="find-products.html">Find a Product</a></li>
+        <li><a href="chemistries.html">Chemistries</a></li>
+        <li><a href="specialty-coatings.html">Specialty Coatings</a></li>
+        <li><a href="colour-range.html">Colour Range</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
       </ul>
     </div>
     <div class="footer__col">
@@ -226,6 +236,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>

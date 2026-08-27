@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pdPageTitle">Product — Qemtex Powder Coatings</title>
+<meta name="description" content="Full product detail, specifications and documents for a Qemtex powder coating — request a free sample or a quote.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg class="visually-hidden" aria-hidden="true">
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo-full-dark.png" alt="Qemtex" class="logo__img logo__img--dark">
+      <img src="assets/img/logo-full-white.png" alt="Qemtex" class="logo__img logo__img--light">
+    </a>
+
+    <nav class="nav" id="siteNav">
+      <div class="nav-item">
+        <a href="products.html">Products <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="find-products.html" class="nav-dropdown__featured"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Find a Product</a>
+          <div class="nav-dropdown__divider"></div>
+          <span class="nav-dropdown__label">Explore</span>
+          <a href="chemistries.html">Chemistries</a>
+          <a href="specialty-coatings.html">Specialty Coatings</a>
+          <a href="colour-range.html">Colour Range</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="industries.html">Industries <svg class="nav-item__caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="industry-architecture.html">Architecture &amp; Construction</a>
+          <a href="industry-appliances.html">Appliances &amp; White Goods</a>
+          <a href="industry-furniture.html">Furniture</a>
+          <a href="industry-industrial.html">General Industrial</a>
+          <a href="industry-automotive.html">Automotive &amp; Transportation</a>
+          <a href="industry-oilgas.html">Oil &amp; Gas / Pipeline</a>
+          <a href="industry-agriculture.html">Agriculture &amp; Heavy Equipment</a>
+          <a href="industry-electrical.html">Electronics &amp; Electrical</a>
+        </div>
+      </div>
+      <a href="services.html">Services</a>
+      <a href="rd.html">R&amp;D</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="contact.html?intent=sample" class="btn btn--ghost btn--sm">Request a Sample</a>
+      <a href="contact.html?intent=quote" class="btn btn--primary btn--sm">Request a Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="section section--tight">
+    <div class="container">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="find-products.html">Find a Product</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb__current" id="pdBreadcrumbName">Product</span>
+      </nav>
+
+      <div class="product-detail" id="productDetail" hidden>
+        <div class="product-detail__gallery">
+          <div class="product-detail__swatch" id="pdSwatch"></div>
+        </div>
+        <div class="product-detail__info">
+          <span class="product-detail__code" id="pdCode"></span>
+          <h1 id="pdName"></h1>
+          <div class="product-detail__tags" id="pdTags"></div>
+          <p class="product-detail__desc" id="pdDesc"></p>
+
+          <ul class="product-detail__features" id="pdFeatures"></ul>
+
+          <div class="product-detail__ctas">
+            <a href="contact.html?intent=sample" class="btn btn--primary" id="pdSampleLink">Request a Sample</a>
+            <a href="contact.html?intent=quote" class="btn btn--ghost" id="pdQuoteLink">Request a Quote</a>
+          </div>
+
+          <div class="product-detail__section">
+            <h2>Specifications</h2>
+            <table class="spec-table" id="pdSpecTable"></table>
+            <p class="spec-table__note">Values shown are indicative. Confirm exact application parameters against the technical data sheet before specifying.</p>
+          </div>
+
+          <div class="product-detail__section">
+            <h2>Documents</h2>
+            <ul class="doc-list" id="pdDocuments"></ul>
+          </div>
+
+          <div class="product-detail__section">
+            <h2>Chemistry</h2>
+            <p style="margin-top:0.75rem; color:var(--steel); font-size:0.92rem;">
+              Part of the <a href="#" id="pdChemLink" style="font-weight:600; color:var(--ink); border-bottom:1.5px solid var(--paper-line);">—</a> family. See related products, performance notes and recommended uses on the chemistry page.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-detail__notfound" id="pdNotFound" hidden>
+        <p class="eyebrow" style="justify-content:center;">Not found</p>
+        <h2>We couldn't find that product</h2>
+        <p>It may have been renamed or removed. Browse the full range to find what you're looking for.</p>
+        <a href="find-products.html" class="btn btn--primary">Back to Find a Product</a>
+      </div>
+
+      <div class="product-detail__related" id="pdRelatedWrap" hidden>
+        <div class="section-head">
+          <p class="eyebrow">You may also like</p>
+          <h2>More from this chemistry</h2>
+        </div>
+        <div class="finder-grid" id="pdRelated"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section final-cta">
+    <div class="container final-cta__inner reveal">
+      <h2>Not sure this is the right coating?</h2>
+      <p>Tell us your substrate, environment and finish, and our technical team will confirm the right product — with a free sample before you order.</p>
+      <div class="final-cta__ctas">
+        <a href="contact.html?intent=sample" class="btn btn--primary">Request a Sample</a>
+        <a href="contact.html?intent=quote" class="btn btn--ghost-dark">Request a Quote</a>
+      </div>
+    </div>
+    <div class="final-cta__strip" id="finalStrip" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a href="index.html" class="logo"><img src="assets/img/logo-full-white.png" alt="Qemtex" class="logo__img"></a>
+      <p>Powder coatings made for life. Qemtex is a leading manufacturer of high-performance powder coatings in the UAE, delivering durability, beauty and protection for every surface.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="find-products.html">Find a Product</a></li>
+        <li><a href="chemistries.html">Chemistries</a></li>
+        <li><a href="specialty-coatings.html">Specialty Coatings</a></li>
+        <li><a href="colour-range.html">Colour Range</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Industries</h4>
+      <ul>
+        <li><a href="industry-architecture.html">Architecture &amp; Construction</a></li>
+        <li><a href="industry-appliances.html">Appliances &amp; White Goods</a></li>
+        <li><a href="industry-furniture.html">Furniture</a></li>
+        <li><a href="industry-industrial.html">General Industrial</a></li>
+        <li><a href="industry-automotive.html">Automotive &amp; Transportation</a></li>
+        <li><a href="industry-oilgas.html">Oil &amp; Gas / Pipeline</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html#manufacturing">Our Facility</a></li>
+        <li><a href="about.html#quality">Quality &amp; Certifications</a></li>
+        <li><a href="about.html#sustainability">Sustainability</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer__col footer__contact">
+      <h4>Get in Touch</h4>
+      <p>P.O. Box 41667<br>Sharjah, United Arab Emirates</p>
+      <p><a href="tel:+97165317777">+971 6 531 7777</a></p>
+      <p><a href="mailto:info@qemtex.com">info@qemtex.com</a></p>
+      <p><a href="https://www.qemtex.com">www.qemtex.com</a></p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>&copy; 2026 Qemtex Powder Coatings LLC. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="sitemap.html">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products-data.js?v=1"></script>
+<script src="js/main.js?v=7"></script>
+</body>
+</html>
